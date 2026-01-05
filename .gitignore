@@ -1,0 +1,61 @@
+# Dependencies
+node_modules/
+
+# Environment
+.env
+.env.local
+.env.*.local
+.env.tools
+
+# MCP overlay configs (contain secrets/enabled status)
+config/proxy-mcp/internal-mcps.local.json
+config/proxy-mcp/internal-mcps.staging.json
+config/proxy-mcp/internal-mcps.prod.json
+config/proxy-mcp/observability-report.json
+
+# Build outputs
+dist/
+build/
+*.tsbuildinfo
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Test coverage
+coverage/
+
+# Cache
+.cache/
+.eslintcache
+
+# Memory backups (large files)
+.claude/memory-backup/archive/*.tar.gz
+
+# Credentials
+credentials.json
+**/secrets/
+*.pem
+*.key
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Memory storage (M3)
+.taisun/
+
+# Document exports
+docs/exports/
